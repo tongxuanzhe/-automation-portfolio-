@@ -1,0 +1,7 @@
+{
+  "review_required": true,
+  "sent": false,
+  "to": "buyer2@example.test",
+  "subject": "Re: Demo conflicting quantity",
+  "body": "お問い合わせいただき、ありがとうございます。\n\n商品名：A4ファイル\n\nご希望の納期：2027-01-10\n\n恐れ入りますが、数量をお知らせいただけますか。\n\n内容を確認のうえ、改めてご案内いたします。\n"
+}

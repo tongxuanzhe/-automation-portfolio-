@@ -1,0 +1,4 @@
+﻿file,sender,subject,product,quantity,due,status,missing,draft
+01-complete.eml,buyer@example.test,Demo quotation request,段ボール箱 A4,120,12月25日,draft_ready,,drafts/bc8820637647f009.json
+02-missing.eml,shop@example.test,Demo incomplete request,卓上POPスタンド,,,review,"quantity,due",drafts/26521879c1e54d6d.json
+03-conflict.eml,buyer2@example.test,Demo conflicting quantity,A4ファイル,,2027-01-10,review,quantity,drafts/622507a08aa62764.json

@@ -1,0 +1,11 @@
+From: buyer@example.test
+To: sales@example.test
+Subject: Demo quotation request
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+商品名：段ボール箱 A4
+希望数量：１２０個
+希望納期：１２月２５日
+ご確認をお願いします。

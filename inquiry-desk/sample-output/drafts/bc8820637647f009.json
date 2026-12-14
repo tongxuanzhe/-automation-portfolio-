@@ -1,0 +1,7 @@
+{
+  "review_required": true,
+  "sent": false,
+  "to": "buyer@example.test",
+  "subject": "Re: Demo quotation request",
+  "body": "お問い合わせいただき、ありがとうございます。\n\n商品名：段ボール箱 A4\n\n数量：120\n\nご希望の納期：12月25日\n\n内容を確認のうえ、改めてご案内いたします。\n"
+}

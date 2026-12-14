@@ -1,0 +1,7 @@
+{
+  "review_required": true,
+  "sent": false,
+  "to": "shop@example.test",
+  "subject": "Re: Demo incomplete request",
+  "body": "お問い合わせいただき、ありがとうございます。\n\n商品名：卓上POPスタンド\n\n恐れ入りますが、数量・ご希望の納期をお知らせいただけますか。\n\n内容を確認のうえ、改めてご案内いたします。\n"
+}

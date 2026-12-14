@@ -1,0 +1,9 @@
+From: shop@example.test
+To: sales@example.test
+Subject: Demo incomplete request
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+商品：卓上POPスタンド
+在庫について教えてください。

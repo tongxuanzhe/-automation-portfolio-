@@ -1,0 +1,11 @@
+From: buyer2@example.test
+To: sales@example.test
+Subject: Demo conflicting quantity
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+商品：A4ファイル
+数量：5
+数量：20
+納期：2027-01-10
