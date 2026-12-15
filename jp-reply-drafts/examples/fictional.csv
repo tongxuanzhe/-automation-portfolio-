@@ -1,0 +1,5 @@
+product,quantity,due,status,missing,quantity_unit,quantity_unit_alternative,buyer_requested_terms
+AX-12,30,2027-01-20,draft_ready,,個,,"1個1,800円"
+AX-12,,2027-01-20,review,quantity,,,希望数量は未記載
+AX-12,30/50,2027-01-20,review,quantity,,,数量が不一致
+AX-12,30,2027-01-20,draft_ready,,箱,個,箱と個が混在

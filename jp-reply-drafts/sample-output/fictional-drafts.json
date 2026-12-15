@@ -1,0 +1,48 @@
+[
+  {
+    "source_row": 2,
+    "approval_required": true,
+    "quantity_unit": "個",
+    "reason_codes": [],
+    "subject": "お問い合わせの件",
+    "body": "お問い合わせありがとうございます。\nご希望内容を承りました。価格・在庫・納期は確認のうえ、改めてご案内いたします。",
+    "review_note": null,
+    "route": "acknowledge"
+  },
+  {
+    "source_row": 3,
+    "approval_required": true,
+    "quantity_unit": null,
+    "reason_codes": [
+      "needs_quantity"
+    ],
+    "subject": "お問い合わせの件",
+    "body": "お問い合わせありがとうございます。\n恐れ入りますが、ご希望の数量をお知らせいただけますか。",
+    "review_note": null,
+    "route": "clarify"
+  },
+  {
+    "source_row": 4,
+    "approval_required": true,
+    "quantity_unit": null,
+    "reason_codes": [
+      "invalid_or_conflicting_quantity"
+    ],
+    "subject": null,
+    "body": null,
+    "review_note": "入力内容を確認し、不明点を解消してから返信案を作成してください。",
+    "route": "manual_review"
+  },
+  {
+    "source_row": 5,
+    "approval_required": true,
+    "quantity_unit": null,
+    "reason_codes": [
+      "conflicting_quantity_units"
+    ],
+    "subject": null,
+    "body": null,
+    "review_note": "数量の単位が一致しません。お客様にご希望の単位をご確認ください。",
+    "route": "manual_review"
+  }
+]
